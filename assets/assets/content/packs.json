@@ -1,0 +1,564 @@
+{
+ "items": [
+  {
+   "schema": "hanzee.pack/1",
+   "id": "textbook-hsk1",
+   "title": {
+    "id": "Urutan buku 新HSK教程 1",
+    "en": "新HSK教程 1 lesson order"
+   },
+   "level": 1,
+   "note": {
+    "id": "Urutan kata mengikuti 15 pelajaran buku 新HSK教程 1 (FLTRP, 2026). Bukan produk penerbit: dialog, latihan, dan audio buku tidak ada di sini.",
+    "en": "Words in the order of the 15 lessons of 新HSK教程 1 (FLTRP, 2026). Not a publisher product: the book's dialogues, exercises and audio are not included."
+   },
+   "lessons": [
+    {
+     "no": 1,
+     "title": {
+      "id": "Menyapa dan berterima kasih",
+      "en": "Greetings and thanks"
+     },
+     "words": [
+      "不客气",
+      "大家",
+      {
+       "hanzi": "好",
+       "pinyin": "hǎo"
+      },
+      "老师",
+      "们",
+      "你好",
+      "你们",
+      "您",
+      "同学",
+      "谢谢",
+      "学生",
+      "再见"
+     ]
+    },
+    {
+     "no": 2,
+     "title": {
+      "id": "Nama dan perkenalan",
+      "en": "Names and introductions"
+     },
+     "grammar": [
+      "g1_qw",
+      "g1_bu"
+     ],
+     "words": [
+      "不",
+      "对不起",
+      "高兴",
+      "很",
+      "叫",
+      "没关系",
+      "没事",
+      "名字",
+      "你",
+      "请问",
+      "认识",
+      "什么",
+      "是",
+      "我",
+      "也"
+     ]
+    },
+    {
+     "no": 3,
+     "title": {
+      "id": "Asal negara",
+      "en": "Where people are from"
+     },
+     "grammar": [
+      "g1_shi",
+      "g1_de",
+      "g1_ma"
+     ],
+     "words": [
+      "的",
+      "对",
+      "工作",
+      "国",
+      {
+       "hanzi": "还",
+       "pinyin": "hái"
+      },
+      "姐姐",
+      "吗",
+      "忙",
+      "哪",
+      "女朋友",
+      "人",
+      "谁",
+      "她",
+      "太",
+      {
+       "hanzi": "喂",
+       "pinyin": "wèi"
+      },
+      "我们",
+      "想",
+      "这",
+      {
+       "hanzi": "泰国",
+       "pinyin": "Tàiguó",
+       "meaningId": "Thailand",
+       "meaningEn": "Thailand",
+       "partOfSpeech": "noun"
+      },
+      "中国",
+      "中文",
+      {
+       "hanzi": "法国",
+       "pinyin": "Fǎguó",
+       "meaningId": "Prancis",
+       "meaningEn": "France",
+       "partOfSpeech": "noun"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "title": {
+      "id": "Keluarga, angka, dan umur",
+      "en": "Family, numbers and age"
+     },
+     "grammar": [
+      "g1_you",
+      "g1_measure",
+      "g1_ne"
+     ],
+     "words": [
+      "八",
+      "爸爸",
+      "百",
+      "大",
+      "多",
+      "多少",
+      "儿子",
+      "二",
+      "哥哥",
+      "个",
+      "孩子",
+      "和",
+      "几",
+      "家",
+      "今年",
+      "九",
+      "口",
+      {
+       "hanzi": "两",
+       "pinyin": "liǎng"
+      },
+      "零",
+      "六",
+      "妈妈",
+      "没有",
+      "妹妹",
+      "呢",
+      "女儿",
+      "七",
+      "千",
+      "三",
+      "十",
+      "四",
+      "岁",
+      "他",
+      "五",
+      "一",
+      "有"
+     ]
+    },
+    {
+     "no": 5,
+     "title": {
+      "id": "Hari dan waktu luang",
+      "en": "Days and free time"
+     },
+     "words": [
+      "菜",
+      "电脑",
+      "好看",
+      "号",
+      {
+       "hanzi": "会",
+       "pinyin": "huì"
+      },
+      "饺子",
+      "今天",
+      "面条儿",
+      "日",
+      "它",
+      "喜欢",
+      "下班",
+      "新",
+      "星期",
+      "星期日",
+      "星期天",
+      "休息",
+      "一些",
+      "月",
+      "真",
+      "做",
+      "做饭"
+     ]
+    },
+    {
+     "no": 6,
+     "title": {
+      "id": "Belanja dan nomor telepon",
+      "en": "Shopping and phone numbers"
+     },
+     "grammar": [
+      "g1_modal"
+     ],
+     "words": [
+      "包子",
+      "超市",
+      "吃",
+      "出租车",
+      "电话",
+      "东西",
+      "非常",
+      "好吃",
+      "买",
+      "米饭",
+      "明天",
+      "哪儿",
+      "那边",
+      "牛奶",
+      "去",
+      "手机",
+      "晚饭",
+      "些",
+      "怎么",
+      "坐"
+     ]
+    },
+    {
+     "no": 7,
+     "title": {
+      "id": "Jam dan jadwal",
+      "en": "Clock times and schedules"
+     },
+     "words": [
+      "吧",
+      "半",
+      {
+       "hanzi": "点",
+       "pinyin": "diǎn"
+      },
+      "电影",
+      "电影院",
+      "店",
+      "分",
+      "分钟",
+      "后",
+      "见",
+      {
+       "hanzi": "看",
+       "pinyin": "kàn"
+      },
+      "课",
+      "里",
+      "上班",
+      "上课",
+      "上午",
+      "事",
+      "晚上",
+      "下课",
+      "下午",
+      "现在",
+      "医院",
+      "在",
+      "早上"
+     ]
+    },
+    {
+     "no": 8,
+     "title": {
+      "id": "Tempat kerja",
+      "en": "Workplaces"
+     },
+     "grammar": [
+      "g1_zai"
+     ],
+     "words": [
+      "病人",
+      "到",
+      "饭",
+      "房间",
+      "看见",
+      "猫",
+      "没",
+      "能",
+      "漂亮",
+      "前",
+      "书店",
+      "外",
+      "午饭",
+      "下",
+      "小",
+      "学校",
+      "医生",
+      {
+       "hanzi": "只",
+       "pinyin": "zhī"
+      },
+      "桌子"
+     ]
+    },
+    {
+     "no": 9,
+     "title": {
+      "id": "Letak benda",
+      "en": "Where things are"
+     },
+     "words": [
+      "白天",
+      {
+       "hanzi": "本",
+       "pinyin": "běn"
+      },
+      "边",
+      "唱",
+      "第",
+      "电视",
+      "读书",
+      "歌",
+      "狗",
+      "好听",
+      "那",
+      "那个",
+      "朋友",
+      "前边",
+      "上",
+      "书",
+      "外边",
+      "玩",
+      "学习",
+      "椅子"
+     ]
+    },
+    {
+     "no": 10,
+     "title": {
+      "id": "Harga dan pakaian",
+      "en": "Prices and clothes"
+     },
+     "grammar": [
+      "g1_hen"
+     ],
+     "words": [
+      "杯子",
+      "穿",
+      "贵",
+      "件",
+      "斤",
+      "块",
+      "那儿",
+      "那些",
+      "男",
+      "女",
+      "便宜",
+      "苹果",
+      "钱",
+      "商店",
+      "少",
+      {
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán",
+       "meaningId": "pramuniaga",
+       "meaningEn": "shop assistant",
+       "partOfSpeech": "noun"
+      },
+      "水果",
+      "衣服",
+      "元",
+      "怎么样",
+      "这边",
+      "这儿",
+      "这些"
+     ]
+    },
+    {
+     "no": 11,
+     "title": {
+      "id": "Sekolah dan yang sedang dikerjakan",
+      "en": "School and what is going on now"
+     },
+     "grammar": [
+      "g2_zhengzai"
+     ],
+     "words": [
+      "车",
+      "大学",
+      "大学生",
+      "弟弟",
+      "读",
+      "饭店",
+      "开车",
+      "哪里",
+      "那里",
+      "起床",
+      "时候",
+      "睡",
+      "睡觉",
+      "说",
+      "问",
+      "小朋友",
+      "学",
+      "要",
+      {
+       "hanzi": "医",
+       "pinyin": "yī",
+       "meaningId": "ilmu kedokteran (学医)",
+       "meaningEn": "medicine (学医)",
+       "partOfSpeech": "noun"
+      },
+      "找",
+      "正在",
+      "知道",
+      "昨天"
+     ]
+    },
+    {
+     "no": 12,
+     "title": {
+      "id": "Cuaca dan sakit",
+      "en": "Weather and feeling ill"
+     },
+     "grammar": [
+      "g1_tai"
+     ],
+     "words": [
+      "病",
+      "公司",
+      "喝",
+      "回",
+      "觉得",
+      "看病",
+      "来",
+      "了",
+      "冷",
+      "热",
+      "生病",
+      "水",
+      "天",
+      "天气",
+      "下雨",
+      "雪",
+      "药",
+      "一点儿",
+      "有点儿",
+      "雨",
+      "再",
+      "这里"
+     ]
+    },
+    {
+     "no": 13,
+     "title": {
+      "id": "Memesan dan meminta",
+      "en": "Ordering and asking for things"
+     },
+     "words": [
+      "杯",
+      "茶",
+      "打电话",
+      {
+       "hanzi": "服务员",
+       "pinyin": "fúwùyuán",
+       "meaningId": "pelayan",
+       "meaningEn": "waiter; server",
+       "partOfSpeech": "noun"
+      },
+      "给",
+      "鸡蛋",
+      "可以",
+      "卖",
+      "面包",
+      "女士",
+      "请",
+      "问题",
+      "先生",
+      "一半",
+      "一下",
+      "早饭",
+      "这个"
+     ]
+    },
+    {
+     "no": 14,
+     "title": {
+      "id": "Belajar bahasa Mandarin",
+      "en": "Learning Mandarin"
+     },
+     "grammar": [
+      "g1_le"
+     ],
+     "words": [
+      "不要",
+      "都",
+      "火车",
+      "开",
+      "明年",
+      "哪些",
+      "上学",
+      "说话",
+      "他们",
+      "它们",
+      "她们",
+      "听",
+      "听见",
+      "晚",
+      "小学",
+      "小学生",
+      "写",
+      "有的",
+      "有些",
+      "中午",
+      "中学",
+      "中学生",
+      "字",
+      "汉语",
+      "汉字"
+     ]
+    },
+    {
+     "no": 15,
+     "title": {
+      "id": "Bepergian",
+      "en": "Travelling"
+     },
+     "words": [
+      "爱",
+      "飞机",
+      "好玩儿",
+      "机场",
+      "家人",
+      "接",
+      "哪个",
+      "男朋友",
+      "年",
+      "去年",
+      "时间",
+      "小时",
+      "早",
+      "住",
+      "北京",
+      {
+       "hanzi": "西安",
+       "pinyin": "Xī'ān",
+       "meaningId": "Xi'an",
+       "meaningEn": "Xi'an",
+       "partOfSpeech": "noun"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
